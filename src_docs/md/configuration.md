@@ -24,16 +24,16 @@ The block above lists every option with its default value.
 
 ## Options
 
-| Option | Type | Default | Effect |
-|--------|------|---------|--------|
-| `stage_dir` | string | `stage` | Directory for cousin files, relative to the parent of `docs_dir` |
-| `html_element` | string or list of strings | `main` | CSS selector or selectors for the content to extract |
-| `target_tag` | string | `article` | Tag name for the extracted element in the output |
-| `include_frontmatter` | boolean | `true` | Write the source page's YAML front matter at the top of the cousin file |
-| `preserve_links` | boolean | `false` | Prefix root-relative `href` and `src` values with `.` |
-| `minify` | boolean | `false` | Remove line breaks and whitespace between tags |
-| `prettify` | boolean | `false` | Indent the HTML with BeautifulSoup's `prettify()` |
-| `verbose` | boolean | `false` | Log extra details about each page |
+| Option                | Type                      | Default   | Effect                                                                  |
+| --------------------- | ------------------------- | --------- | ----------------------------------------------------------------------- |
+| `stage_dir`           | string                    | `stage`   | Directory for cousin files, relative to the parent of `docs_dir`        |
+| `html_element`        | string or list of strings | `main`    | CSS selector or selectors for the content to extract                    |
+| `target_tag`          | string                    | `article` | Tag name for the extracted element in the output                        |
+| `include_frontmatter` | boolean                   | `true`    | Write the source page's YAML front matter at the top of the cousin file |
+| `preserve_links`      | boolean                   | `false`   | Prefix root-relative `href` and `src` values with `.`                   |
+| `minify`              | boolean                   | `false`   | Remove line breaks and whitespace between tags                          |
+| `prettify`            | boolean                   | `false`   | Indent the HTML with BeautifulSoup's `prettify()`                       |
+| `verbose`             | boolean                   | `false`   | Log extra details about each page                                       |
 
 MkDocs checks the type of each option when it loads the configuration and stops if a value has the wrong type.
 

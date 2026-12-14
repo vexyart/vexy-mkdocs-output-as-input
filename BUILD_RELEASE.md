@@ -22,6 +22,7 @@ cd vexy-mkdocs-output-as-input
 ```
 
 This script will:
+
 - Install `uv` if not present
 - Create a virtual environment
 - Install all development dependencies
@@ -35,6 +36,7 @@ This script will:
 ```
 
 This will run:
+
 - Code quality checks (ruff, mypy)
 - Test suite with coverage reporting
 - Pre-commit hooks
@@ -68,13 +70,14 @@ The project uses git tags for versioning with [hatch-vcs](https://github.com/ofe
 ```
 
 The release script will:
+
 1. Check for uncommitted changes
-2. Verify you're on the correct branch
-3. Calculate the next version number
-4. Run the full test suite
-5. Prompt you to update the changelog
-6. Create and push the git tag
-7. Trigger automated CI/CD workflows
+1. Verify you're on the correct branch
+1. Calculate the next version number
+1. Run the full test suite
+1. Prompt you to update the changelog
+1. Create and push the git tag
+1. Trigger automated CI/CD workflows
 
 ### 2. Manual Release Steps
 
@@ -97,43 +100,51 @@ git push origin v1.2.3
 ### CI Workflow (`.github/workflows/ci.yml`)
 
 Triggers on:
+
 - Push to `main` branch
 - Pull requests to `main` branch
 
 **Multiplatform Testing:**
+
 - **Operating Systems:** Ubuntu, Windows, macOS
 - **Python Versions:** 3.9, 3.10, 3.11, 3.12
 
 **Steps:**
+
 1. Install dependencies with `uv`
-2. Run code quality checks (ruff, mypy, pre-commit)
-3. Run test suite with coverage
-4. Build package and verify integrity
-5. Upload build artifacts
+1. Run code quality checks (ruff, mypy, pre-commit)
+1. Run test suite with coverage
+1. Build package and verify integrity
+1. Upload build artifacts
 
 ### Release Workflow (`.github/workflows/release.yml`)
 
 Triggers on:
+
 - Git tag push matching pattern `v*`
 
 **Multiplatform Binary Building:**
+
 - Creates standalone executables for Linux, Windows, and macOS
 - Uses PyInstaller to bundle the CLI tool
 
 **Steps:**
+
 1. **Build Wheels:** Test and build Python wheels for all supported platforms
-2. **Build Binaries:** Create standalone executables using PyInstaller
-3. **Combine Artifacts:** Merge all build artifacts
-4. **PyPI Publishing:** Automatically publish to PyPI using trusted publishing
-5. **GitHub Release:** Create GitHub release with changelog and artifacts
+1. **Build Binaries:** Create standalone executables using PyInstaller
+1. **Combine Artifacts:** Merge all build artifacts
+1. **PyPI Publishing:** Automatically publish to PyPI using trusted publishing
+1. **GitHub Release:** Create GitHub release with changelog and artifacts
 
 ## Distribution Artifacts
 
 ### Python Packages
+
 - **Wheel (`.whl`):** Binary distribution for pip installation
 - **Source Distribution (`.tar.gz`):** Source code archive
 
 ### Standalone Binaries
+
 - **Linux:** `mkdocs-output-as-input-ubuntu-latest`
 - **Windows:** `mkdocs-output-as-input-windows-latest.exe`
 - **macOS:** `mkdocs-output-as-input-macos-latest`
@@ -195,6 +206,7 @@ Follow [Keep a Changelog](https://keepachangelog.com/) format in `CHANGELOG.md`:
 ## Version Management
 
 The project uses semantic versioning (SemVer):
+
 - **MAJOR:** Incompatible API changes
 - **MINOR:** Backwards-compatible functionality additions
 - **PATCH:** Backwards-compatible bug fixes
@@ -206,18 +218,21 @@ Version numbers are automatically generated from git tags by `hatch-vcs`.
 ### Release Failures
 
 1. **Tag already exists:**
+
    ```bash
    git tag -d v1.2.3
    git push origin :refs/tags/v1.2.3
    ```
 
-2. **Tests failing:**
+1. **Tests failing:**
+
    ```bash
    ./scripts/test.sh
    # Fix any issues and retry
    ```
 
-3. **Build issues:**
+1. **Build issues:**
+
    ```bash
    rm -rf dist/ build/ *.egg-info/
    ./scripts/build.sh
@@ -226,8 +241,8 @@ Version numbers are automatically generated from git tags by `hatch-vcs`.
 ### CI/CD Issues
 
 1. **PyPI publishing fails:** Check that trusted publishing is configured in PyPI
-2. **Binary creation fails:** Ensure PyInstaller dependencies are properly installed
-3. **Artifact upload fails:** Check GitHub Actions permissions and storage limits
+1. **Binary creation fails:** Ensure PyInstaller dependencies are properly installed
+1. **Artifact upload fails:** Check GitHub Actions permissions and storage limits
 
 ## Security Considerations
 
@@ -238,6 +253,7 @@ Version numbers are automatically generated from git tags by `hatch-vcs`.
 ## Support
 
 For issues with the build or release process, please:
+
 1. Check the GitHub Actions logs
-2. Review this documentation
-3. Open an issue with detailed error information
+1. Review this documentation
+1. Open an issue with detailed error information

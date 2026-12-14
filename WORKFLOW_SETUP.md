@@ -5,8 +5,8 @@ Since GitHub Apps don't have permission to modify workflow files, you'll need to
 ## Required Setup
 
 1. Create the `.github/workflows/` directory if it doesn't exist
-2. Add the workflow files below
-3. Configure PyPI trusted publishing (optional but recommended)
+1. Add the workflow files below
+1. Configure PyPI trusted publishing (optional but recommended)
 
 ## 1. CI Workflow
 
@@ -286,8 +286,8 @@ jobs:
 To enable automatic PyPI publishing without API keys:
 
 1. Go to your PyPI project settings
-2. Navigate to "Publishing" → "Trusted publishing"
-3. Add a new publisher with these settings:
+1. Navigate to "Publishing" → "Trusted publishing"
+1. Add a new publisher with these settings:
    - Repository: `vexyart/vexy-mkdocs-output-as-input`
    - Environment: `pypi`
    - Workflow: `release.yml`
@@ -304,7 +304,7 @@ Add these secrets to your GitHub repository:
 Once you've added the workflows:
 
 1. Push a commit to trigger the CI workflow
-2. Create a git tag to trigger the release workflow:
+1. Create a git tag to trigger the release workflow:
    ```bash
    git tag -a v0.3.0 -m "Release v0.3.0"
    git push origin v0.3.0

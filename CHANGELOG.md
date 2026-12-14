@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+
 - GitHub Actions CI workflow (`ci.yml`): test matrix on Python 3.12/3.13 across Ubuntu and Windows, a MkDocs 1.5/1.6 compatibility job, a lint job (ruff + black + mypy), and codecov upload.
 - GitHub Actions release workflow (`release.yml`): builds, `twine check`s, publishes to PyPI via trusted publishing, and creates a GitHub Release on `v*` tags.
 - Dependabot configuration for pip and GitHub Actions updates.
@@ -28,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Comprehensive test suite for CLI functionality
 
 ### Changed
+
 - Raised the minimum supported Python to 3.12 to match the code, which already uses PEP 695 `type` statements. Classifiers, ruff/black/mypy targets, and the pyupgrade hook now target 3.12+ (previously the metadata claimed 3.9 support the code could not honour).
 - Added explanatory docstrings on `on_page_read_source`/`on_post_build` describing why capture and extraction are split across two hooks, plus a comment noting that `html_element` is a CSS selector.
 - Corrected stale `this_file` path headers across source, tests, and config.
@@ -36,9 +38,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved error handling and logging throughout the plugin
 - Refactored `build_docs.py` to use proper two-stage MkDocs pipeline:
   1. Source → Intermediate (with plugin capturing HTML)
-  2. Intermediate → Final (standard MkDocs build with full Material theme)
+  1. Intermediate → Final (standard MkDocs build with full Material theme)
 
 ### Fixed
+
 - Fixed broken plugin implementation - all methods now properly implemented
 - Fixed broken test suite - all tests now passing with proper fixtures
 - Fixed mypy type checking errors with appropriate type annotations
@@ -49,6 +52,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.2.0] - 2025-01-14
 
 ### Changed
+
 - **BREAKING**: Migrated to src-layout package structure
 - **BREAKING**: Minimum Python version is now 3.9
 - Switched from Loguru to standard library logging for better integration
@@ -56,6 +60,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved type hints throughout the codebase
 
 ### Added
+
 - Comprehensive test suite with >90% coverage
 - Pre-commit hooks for code quality
 - GitHub Actions CI/CD workflows
@@ -64,6 +69,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Development documentation in README
 
 ### Fixed
+
 - Better error handling for missing files
 - Graceful handling of invalid YAML frontmatter
 - Improved logging messages for debugging
@@ -71,6 +77,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.1.0] - 2025-01-10
 
 ### Added
+
 - Initial release of vexy-mkdocs-output-as-input plugin
 - Core functionality to capture HTML output and create cousin Markdown files
 - Configurable stage directory for output files
@@ -79,11 +86,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Preservation of original YAML frontmatter
 - Verbose logging mode for debugging
 - Basic documentation and examples
-
-[Unreleased]: https://github.com/vexyart/vexy-mkdocs-output-as-input/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/vexyart/vexy-mkdocs-output-as-input/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/vexyart/vexy-mkdocs-output-as-input/releases/tag/v0.1.0
-
 
 ## 2026-10-04 — Issue 102 documentation build repair
 
@@ -96,3 +98,7 @@ Evidence: `/Users/adam/Developer/vcs3/.mkdocs-build-audit/issue-102/README.md`.
 - Use MaterialX search, inherited metadata and a topic index; keep ordered navigation in awesome-nav.
 - The documentation wrapper installs the plugins required by this site.
 - Strict documentation build and rendered output checks passed.
+
+[0.1.0]: https://github.com/vexyart/vexy-mkdocs-output-as-input/releases/tag/v0.1.0
+[0.2.0]: https://github.com/vexyart/vexy-mkdocs-output-as-input/compare/v0.1.0...v0.2.0
+[unreleased]: https://github.com/vexyart/vexy-mkdocs-output-as-input/compare/v0.2.0...HEAD

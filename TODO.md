@@ -1,6 +1,7 @@
 # TODO List for vexy-mkdocs-output-as-input
 
 ## 2026 Modernization (done)
+
 - [x] Add GitHub Actions CI (test matrix 3.12/3.13, MkDocs 1.5/1.6 compat, lint job, codecov)
 - [x] Add release workflow (build + PyPI trusted publishing + GitHub Release) and dependabot
 - [x] Align minimum Python to 3.12 (code uses PEP 695 `type` statements)
@@ -9,13 +10,15 @@
 - [x] Add `use-cases.md` (Webflow / Docusaurus / plain-HTML pipelines)
 
 ## Bigger ideas (parked)
+
 - [ ] Evaluate `selectolax` as a lighter alternative to BeautifulSoup4 for simple
-      tag extraction (~1 MB saving), gated on retaining full CSS-selector support.
+  tag extraction (~1 MB saving), gated on retaining full CSS-selector support.
 - [ ] Harden `preserve_links` beyond the current root-relative heuristic (resolve
-      links relative to each page's depth in the tree).
+  links relative to each page's depth in the tree).
 - [ ] Add a coverage report artifact / badge refresh once CI is live.
 
 ## Phase 1: Documentation Setup
+
 - [x] Create src_docs/ directory structure
 - [x] Create src_docs/index.md with landing page content
 - [x] Create src_docs/getting-started.md with installation guide
@@ -33,6 +36,7 @@
 - [x] Create build script to output docs/ from src_docs/
 
 ## Phase 2: Code Quality Improvements
+
 - [ ] Replace logging with loguru throughout codebase
 - [ ] Add structured logging with context
 - [ ] Implement custom exception classes
@@ -50,6 +54,7 @@
 - [ ] Implement file caching mechanism
 
 ## Phase 3: Test Suite Enhancement
+
 - [ ] Add integration tests for full pipeline
 - [ ] Add theme compatibility tests
 - [ ] Add large site performance tests
@@ -66,6 +71,7 @@
 - [ ] Achieve 100% code coverage
 
 ## Phase 4: Feature Enhancements
+
 - [ ] Add output_format configuration option
 - [ ] Add custom_processors support
 - [ ] Add exclude_patterns option
@@ -81,6 +87,7 @@
 - [ ] Add batch processing support
 
 ## Phase 5: Developer Experience
+
 - [ ] Create VS Code extension scaffolding
 - [ ] Add syntax highlighting for cousin files
 - [ ] Create configuration snippets
@@ -93,6 +100,7 @@
 - [ ] Document plugin chaining
 
 ## Phase 6: Performance and Scalability
+
 - [ ] Implement content hash-based cache
 - [ ] Add incremental processing
 - [ ] Support distributed caching

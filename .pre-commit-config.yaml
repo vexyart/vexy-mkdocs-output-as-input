@@ -1,12 +1,10 @@
 # this_file: .pre-commit-config.yaml
 # See https://pre-commit.com for more information
 # See https://pre-commit.com/hooks.html for more hooks
-
 # Skip generated / vendored artifacts: the built docs site, the codetoprompt
 # snapshot, and the src_docs staging/intermediate copies are regenerated, not
 # hand-edited.
 exclude: '^(docs/|llms\.txt$|src_docs/stage/|src_docs/docs/)'
-
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.5.0
@@ -22,13 +20,11 @@ repos:
       - id: check-toml
       - id: debug-statements
       - id: mixed-line-ending
-
   - repo: https://github.com/asottile/pyupgrade
     rev: v3.15.0
     hooks:
       - id: pyupgrade
         args: [--py312-plus]
-
   # Lint with ruff and format with black, matching the CI lint job exactly so
   # the two never disagree (ruff-format and black can format differently).
   - repo: https://github.com/astral-sh/ruff-pre-commit
@@ -36,12 +32,10 @@ repos:
     hooks:
       - id: ruff
         args: [--fix]
-
   - repo: https://github.com/psf/black
     rev: 24.10.0
     hooks:
       - id: black
-
   - repo: https://github.com/codespell-project/codespell
     rev: v2.2.6
     hooks:

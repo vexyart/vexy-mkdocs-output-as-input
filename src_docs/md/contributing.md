@@ -4,16 +4,16 @@ Bug reports and pull requests are welcome at [github.com/vexyart/vexy-mkdocs-out
 
 ## Repository layout
 
-| Path | Contents |
-|------|----------|
-| `src/mkdocs_output_as_input/plugin.py` | The MkDocs plugin, `OutputAsInputPlugin` |
-| `src/mkdocs_output_as_input/cli.py` | The `mkdocs-output-as-input` command |
-| `src/mkdocs_output_as_input/__init__.py` | Exports `OutputAsInputPlugin` and `__version__` |
-| `tests/` | `pytest` test suite, including an end-to-end MkDocs build in `test_integration.py` |
-| `src_docs/md/` | Source of this documentation site |
-| `src_docs/mkdocs.yml` | Documentation site configuration |
-| `docs/` | Built documentation site, served by GitHub Pages; do not edit by hand |
-| `scripts/` | Helper scripts for setup, tests and builds |
+| Path                                     | Contents                                                                           |
+| ---------------------------------------- | ---------------------------------------------------------------------------------- |
+| `src/mkdocs_output_as_input/plugin.py`   | The MkDocs plugin, `OutputAsInputPlugin`                                           |
+| `src/mkdocs_output_as_input/cli.py`      | The `mkdocs-output-as-input` command                                               |
+| `src/mkdocs_output_as_input/__init__.py` | Exports `OutputAsInputPlugin` and `__version__`                                    |
+| `tests/`                                 | `pytest` test suite, including an end-to-end MkDocs build in `test_integration.py` |
+| `src_docs/md/`                           | Source of this documentation site                                                  |
+| `src_docs/mkdocs.yml`                    | Documentation site configuration                                                   |
+| `docs/`                                  | Built documentation site, served by GitHub Pages; do not edit by hand              |
+| `scripts/`                               | Helper scripts for setup, tests and builds                                         |
 
 ## Set up a development environment
 
@@ -21,23 +21,23 @@ Prerequisites: Python 3.12 or newer and [`uv`](https://docs.astral.sh/uv/).
 
 1. Clone the repository:
 
-    ```bash
-    git clone https://github.com/vexyart/vexy-mkdocs-output-as-input
-    cd vexy-mkdocs-output-as-input
-    ```
+   ```bash
+   git clone https://github.com/vexyart/vexy-mkdocs-output-as-input
+   cd vexy-mkdocs-output-as-input
+   ```
 
-2. Create a virtual environment and install the package with its development extras:
+1. Create a virtual environment and install the package with its development extras:
 
-    ```bash
-    uv venv --python 3.12
-    uv pip install -e ".[dev]"
-    ```
+   ```bash
+   uv venv --python 3.12
+   uv pip install -e ".[dev]"
+   ```
 
-3. Install the pre-commit hooks:
+1. Install the pre-commit hooks:
 
-    ```bash
-    uv run pre-commit install
-    ```
+   ```bash
+   uv run pre-commit install
+   ```
 
 `scripts/dev-setup.sh` performs the same steps.
 
@@ -77,8 +77,8 @@ After a push to `main` that changes `src_docs/`, the `docs.yml` workflow rebuild
 `publish.sh` makes a release:
 
 1. `gitnextver` commits pending changes, creates the next `vX.Y.Z` tag and pushes it.
-2. `./build.sh package` builds the package from that tag.
-3. `uv publish` uploads `dist/*` to PyPI. This needs `UV_PUBLISH_TOKEN` or another `uv publish` credential.
+1. `./build.sh package` builds the package from that tag.
+1. `uv publish` uploads `dist/*` to PyPI. This needs `UV_PUBLISH_TOKEN` or another `uv publish` credential.
 
 Pushing a `v*` tag also starts the `release.yml` workflow, which builds the package, uploads it to PyPI through trusted publishing (skipping files that already exist), and creates a GitHub release.
 

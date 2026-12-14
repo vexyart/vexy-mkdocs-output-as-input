@@ -15,9 +15,9 @@ A MkDocs plugin that captures HTML output and creates "cousin" Markdown files wi
 This plugin enables powerful post-processing workflows by:
 
 1. ✅ Preserving your original Markdown structure and frontmatter
-2. ✅ Capturing the fully-rendered HTML output from MkDocs
-3. ✅ Creating new Markdown files that combine original metadata with processed HTML
-4. ✅ Enabling further processing by other static site generators
+1. ✅ Capturing the fully-rendered HTML output from MkDocs
+1. ✅ Creating new Markdown files that combine original metadata with processed HTML
+1. ✅ Enabling further processing by other static site generators
 
 ## Installation
 
@@ -71,6 +71,7 @@ plugins:
 ### Advanced Examples
 
 Extract multiple elements:
+
 ```yaml
 plugins:
   - output-as-input:
@@ -78,6 +79,7 @@ plugins:
 ```
 
 Extract using CSS selectors:
+
 ```yaml
 plugins:
   - output-as-input:
@@ -86,22 +88,23 @@ plugins:
 
 ### Options Explained
 
-| Option | Type | Default | Description |
-|--------|------|---------|-------------|
-| `stage_dir` | string | `"stage"` | Directory name for output files (relative to project root) |
-| `html_element` | string or list | `"main"` | CSS selector(s) for HTML elements to extract |
-| `target_tag` | string | `"article"` | HTML tag to use in the output (replaces extracted element's tag) |
-| `include_frontmatter` | boolean | `true` | Include YAML frontmatter in output files |
-| `preserve_links` | boolean | `false` | Convert absolute links to relative (e.g., `/path` → `./path`) |
-| `minify` | boolean | `false` | Minify HTML output (remove whitespace) |
-| `prettify` | boolean | `false` | Prettify HTML output (add indentation) |
-| `verbose` | boolean | `false` | Enable detailed logging for debugging |
+| Option                | Type           | Default     | Description                                                      |
+| --------------------- | -------------- | ----------- | ---------------------------------------------------------------- |
+| `stage_dir`           | string         | `"stage"`   | Directory name for output files (relative to project root)       |
+| `html_element`        | string or list | `"main"`    | CSS selector(s) for HTML elements to extract                     |
+| `target_tag`          | string         | `"article"` | HTML tag to use in the output (replaces extracted element's tag) |
+| `include_frontmatter` | boolean        | `true`      | Include YAML frontmatter in output files                         |
+| `preserve_links`      | boolean        | `false`     | Convert absolute links to relative (e.g., `/path` → `./path`)    |
+| `minify`              | boolean        | `false`     | Minify HTML output (remove whitespace)                           |
+| `prettify`            | boolean        | `false`     | Prettify HTML output (add indentation)                           |
+| `verbose`             | boolean        | `false`     | Enable detailed logging for debugging                            |
 
 ## How It Works
 
 ### Input → Process → Output
 
 1. **Input**: Your source Markdown with frontmatter
+
    ```markdown
    ---
    title: My Page
@@ -113,7 +116,8 @@ plugins:
    This is my content with **markdown**.
    ```
 
-2. **MkDocs Processing**: Renders to HTML as usual
+1. **MkDocs Processing**: Renders to HTML as usual
+
    ```html
    <main class="md-content">
      <h1>My Page</h1>
@@ -121,7 +125,8 @@ plugins:
    </main>
    ```
 
-3. **Output**: Cousin file with preserved frontmatter + extracted HTML
+1. **Output**: Cousin file with preserved frontmatter + extracted HTML
+
    ```markdown
    ---
    title: My Page
@@ -273,19 +278,22 @@ mypy src
 The project uses automated build and release workflows:
 
 1. **Local Release Script:**
+
    ```bash
    ./scripts/release.sh patch  # Creates v1.0.1 -> v1.0.2
    ./scripts/release.sh minor  # Creates v1.0.2 -> v1.1.0
    ./scripts/release.sh major  # Creates v1.1.0 -> v2.0.0
    ```
 
-2. **GitHub Actions:** Automatically triggered on git tags
+1. **GitHub Actions:** Automatically triggered on git tags
+
    - Runs tests on multiple platforms (Linux, Windows, macOS)
    - Builds Python packages and standalone binaries
    - Publishes to PyPI using trusted publishing
    - Creates GitHub releases with artifacts
 
-3. **Standalone Binaries:** Available for download from releases
+1. **Standalone Binaries:** Available for download from releases
+
    - Linux: `mkdocs-output-as-input-ubuntu-latest`
    - Windows: `mkdocs-output-as-input-windows-latest.exe`
    - macOS: `mkdocs-output-as-input-macos-latest`
@@ -297,10 +305,10 @@ See [BUILD_RELEASE.md](BUILD_RELEASE.md) for detailed documentation.
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
 
 1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+1. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+1. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+1. Push to the branch (`git push origin feature/AmazingFeature`)
+1. Open a Pull Request
 
 ## License
 

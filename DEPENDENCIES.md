@@ -7,12 +7,12 @@ mypy, pytest, pre-commit) are omitted.
 
 ## Runtime
 
-| Package | Why |
-|---|---|
-| `mkdocs>=1.6.0` | The host application. The plugin registers against MkDocs' `on_page_read_source` and `on_post_build` event hooks. Pinned to `>=1.6` for the stable plugin event API; CI additionally smoke-tests against the `1.5.x` line. |
-| `beautifulsoup4>=4.12.0` | HTML extraction. The plugin parses each rendered page and pulls out one or more elements by CSS selector. See the parser note below. |
-| `pyyaml>=6.0` | Reads YAML frontmatter from source Markdown and re-serialises it into the cousin file. `safe_load` / `safe_dump` only. |
-| `loguru>=0.7.0` | Structured, contextual logging with zero configuration. Used for the optional `verbose` diagnostics. |
+| Package                  | Why                                                                                                                                                                                                                        |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `mkdocs>=1.6.0`          | The host application. The plugin registers against MkDocs' `on_page_read_source` and `on_post_build` event hooks. Pinned to `>=1.6` for the stable plugin event API; CI additionally smoke-tests against the `1.5.x` line. |
+| `beautifulsoup4>=4.12.0` | HTML extraction. The plugin parses each rendered page and pulls out one or more elements by CSS selector. See the parser note below.                                                                                       |
+| `pyyaml>=6.0`            | Reads YAML frontmatter from source Markdown and re-serialises it into the cousin file. `safe_load` / `safe_dump` only.                                                                                                     |
+| `loguru>=0.7.0`          | Structured, contextual logging with zero configuration. Used for the optional `verbose` diagnostics.                                                                                                                       |
 
 ## BeautifulSoup4 parser choice
 

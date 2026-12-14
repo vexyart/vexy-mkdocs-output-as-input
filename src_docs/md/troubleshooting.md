@@ -14,9 +14,9 @@ The plugin logs through `loguru` to standard error. Turn on `verbose: true` for 
 **Fix.**
 
 1. Open one page from `site/` in a browser or text editor and find the element that wraps the content.
-2. Set `html_element` to a selector for it, for example `div[role=main]` for the built-in theme or `article.md-content__inner` for Material.
-3. Test the selector on that page with `mkdocs-output-as-input process site/index.html /tmp/test.md --html-element "<selector>"`.
-4. Run `mkdocs build` again.
+1. Set `html_element` to a selector for it, for example `div[role=main]` for the built-in theme or `article.md-content__inner` for Material.
+1. Test the selector on that page with `mkdocs-output-as-input process site/index.html /tmp/test.md --html-element "<selector>"`.
+1. Run `mkdocs build` again.
 
 These messages do not fail `mkdocs build --strict`, because `loguru` messages are not MkDocs warnings. Check the build output for them, or count the cousin files.
 
@@ -48,10 +48,10 @@ mkdocs build
 Check these in order:
 
 1. `include_frontmatter` is not set to `false`.
-2. The source file starts with `---` on the very first line, with nothing before it, not even a blank line or a byte-order mark.
-3. The block ends with a line that is exactly `---`.
-4. The block is valid YAML. If it is not, the plugin logs `Failed to parse frontmatter`.
-5. The block is not empty.
+1. The source file starts with `---` on the very first line, with nothing before it, not even a blank line or a byte-order mark.
+1. The block ends with a line that is exactly `---`.
+1. The block is valid YAML. If it is not, the plugin logs `Failed to parse frontmatter`.
+1. The block is not empty.
 
 ## The front matter looks different from the source
 
