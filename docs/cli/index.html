@@ -883,14 +883,14 @@
 <a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="gh"># x</span>
 </code></pre></div>
 <ol>
-<li>
-<p>Run the command with a selector that matches the theme's content area:</p>
+<li>Run the command with a selector that matches the theme's content area:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>mkdocs-output-as-input<span class="w"> </span>process<span class="w"> </span>page.html<span class="w"> </span>out.md<span class="w"> </span>--html-element<span class="w"> </span><span class="s1">'div[role=main]'</span>
 </code></pre></div>
 <p>The tool logs <code>Processing file</code> and <code>Successfully wrote output file</code>.</p>
-</li>
-<li>
-<p>Read the result:</p>
+<ol>
+<li>Read the result:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>---
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="gu">title: My Page</span>
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="gu">---</span>
@@ -899,8 +899,6 @@
 <a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>&lt;h1 id="my-page"&gt;My Page&lt;/h1&gt;
 <a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>...
 </code></pre></div>
-</li>
-</ol>
 <p>The front matter came from <code>page.md</code>; the HTML came from <code>page.html</code>.</p>
 <h2 id="differences-from-the-plugin">Differences from the plugin<a class="headerlink" href="#differences-from-the-plugin" title="Permanent link">&para;</a></h2>
 <p>The command shares its approach with the plugin but is a separate implementation. Three details differ:</p>

@@ -833,24 +833,22 @@
 <h2 id="set-up-a-development-environment">Set up a development environment<a class="headerlink" href="#set-up-a-development-environment" title="Permanent link">&para;</a></h2>
 <p>Prerequisites: Python 3.12 or newer and <a href="https://docs.astral.sh/uv/"><code>uv</code></a>.</p>
 <ol>
-<li>
-<p>Clone the repository:</p>
+<li>Clone the repository:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/vexyart/vexy-mkdocs-output-as-input
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">cd</span><span class="w"> </span>vexy-mkdocs-output-as-input
 </code></pre></div>
-</li>
-<li>
-<p>Create a virtual environment and install the package with its development extras:</p>
+<ol>
+<li>Create a virtual environment and install the package with its development extras:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>uv<span class="w"> </span>venv<span class="w"> </span>--python<span class="w"> </span><span class="m">3</span>.12
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span><span class="s2">".[dev]"</span>
 </code></pre></div>
-</li>
-<li>
-<p>Install the pre-commit hooks:</p>
+<ol>
+<li>Install the pre-commit hooks:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>uv<span class="w"> </span>run<span class="w"> </span>pre-commit<span class="w"> </span>install
 </code></pre></div>
-</li>
-</ol>
 <p><code>scripts/dev-setup.sh</code> performs the same steps.</p>
 <h2 id="run-the-tests-and-checks">Run the tests and checks<a class="headerlink" href="#run-the-tests-and-checks" title="Permanent link">&para;</a></h2>
 <p>Run the test suite:</p>

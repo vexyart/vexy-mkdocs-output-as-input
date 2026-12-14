@@ -750,8 +750,8 @@
 </ul>
 <h2 id="steps">Steps<a class="headerlink" href="#steps" title="Permanent link">&para;</a></h2>
 <ol>
-<li>
-<p>Find out which HTML element holds the page content in your theme. The default selector is <code>main</code>, which does not suit every theme:</p>
+<li>Find out which HTML element holds the page content in your theme. The default selector is <code>main</code>, which does not suit every theme:</li>
+</ol>
 <table>
 <thead>
 <tr>
@@ -771,9 +771,9 @@
 </tbody>
 </table>
 <p>The built-in <code>mkdocs</code> theme has no <code>&lt;main&gt;</code> element, so with the default selector the plugin finds nothing. In Material, <code>main</code> matches <code>&lt;main class="md-main"&gt;</code>, which also contains the navigation sidebars.</p>
-</li>
-<li>
-<p>Add the plugin to <code>mkdocs.yml</code>. For the built-in theme:</p>
+<ol>
+<li>Add the plugin to <code>mkdocs.yml</code>. For the built-in theme:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">site_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Demo</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nt">plugins</span><span class="p">:</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">search</span>
@@ -781,15 +781,15 @@
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">      </span><span class="nt">html_element</span><span class="p">:</span><span class="w"> </span><span class="s">"div[role=main]"</span>
 </code></pre></div>
 <p>Keep any plugins you already use. When you list <code>plugins:</code> yourself, MkDocs no longer adds <code>search</code> automatically, so list it if you want it.</p>
-</li>
-<li>
-<p>Build the site:</p>
+<ol>
+<li>Build the site:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>mkdocs<span class="w"> </span>build
 </code></pre></div>
 <p>MkDocs writes <code>site/</code> as usual. The plugin then logs <code>Creating stage directory</code> and, at the end, <code>Post-build processing complete</code> with the number of processed and failed pages.</p>
-</li>
-<li>
-<p>Look at the cousin files. They are in <code>stage/</code>, next to <code>docs/</code>:</p>
+<ol>
+<li>Look at the cousin files. They are in <code>stage/</code>, next to <code>docs/</code>:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>my-project/
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>├── docs/
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>│   ├── index.md
@@ -803,8 +803,6 @@
 <a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>└── mkdocs.yml
 </code></pre></div>
 <p>Each file in <code>stage/</code> has the same relative path as its source page.</p>
-</li>
-</ol>
 <h2 id="what-a-cousin-file-contains">What a cousin file contains<a class="headerlink" href="#what-a-cousin-file-contains" title="Permanent link">&para;</a></h2>
 <p>Source <code>docs/guide/setup.md</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="gh"># Setup</span>
